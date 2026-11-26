@@ -19,7 +19,7 @@ const Skills = () => {
             <div className="flex items-center m-2 border border-white rounded-lg w-fit responsiveDiv">
               <img
                 className="m-2 rounded-xl"
-                src="https://res.cloudinary.com/teepublic/image/private/s--v2JODg9W--/t_Preview/b_rgb:191919,c_limit,f_jpg,h_630,q_90,w_630/v1520050660/production/designs/2416585_0.jpg"
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/960px-Python-logo-notext.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
                 height="80"
                 width="80"
               ></img>
@@ -144,15 +144,6 @@ const Skills = () => {
                 width="80"
               ></img>
               <h1 className="m-2 text-xs md:text-xl">React.js</h1>
-            </div>
-            <div className="flex items-center m-2 border border-white rounded-lg w-fit">
-              <img
-                className="m-2 rounded-xl"
-                src="https://tse1.mm.bing.net/th/id/OIP.glH-dtdIeiiwdgNRWzAJZAHaHD?rs=1&pid=ImgDetMain&o=7&rm=3"
-                height="80"
-                width="80"
-              ></img>
-              <h1 className="m-2 text-xs md:text-xl">Redux Toolkit</h1>
             </div>
           </div>
         </div>

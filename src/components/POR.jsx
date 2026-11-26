@@ -1,5 +1,6 @@
 import React from "react";
 import "./POR.css";
+
 const POR = () => {
   return (
     <div className="flex flex-col items-center justify-center" id="POR">
@@ -7,11 +8,47 @@ const POR = () => {
         Experience
       </h1>
       <h2 className="w-4/5 m-3 mb-6 text-4xl text-center text-white">
-        These experiences as a student, while taking on various roles, have
-        significantly enhanced my skills and accelerated my learning.
+        These experiences have significantly enhanced my skills and accelerated
+        my learning.
       </h2>
       <section className="text-white timeline-section">
         <div className="timeline-items">
+          <div className="timeline-item">
+            <div className="timeline-dot"></div>
+            <div className="timeline-date">2026</div>
+            <div className="timeline-content">
+              <div className="flex items-center gap-3">
+                <img
+                  className="bg-white rounded-2xl collegeLogo"
+                  src="https://www.stuam.com/images/stuam-logo.png"
+                />
+                <div>
+                  <h1 className="text-left ">Stuam Technologies</h1>
+                  <h1 className="text-left ">Software Engineer</h1>
+                  <h1 className="text-left">Jun 2026 - Jul 2026</h1>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="timeline-item">
+            <div className="timeline-dot"></div>
+            <div className="timeline-date">2025</div>
+            <div className="timeline-content">
+              <div className="flex items-center gap-3">
+                <img
+                  className="bg-white rounded-2xl collegeLogo"
+                  src="https://www.stuam.com/images/stuam-logo.png"
+                />
+                <div>
+                  <h1 className="text-left ">Stuam Technologies</h1>
+                  <h1 className="text-left ">Software Intern</h1>
+                  <h1 className="text-left">Dec 2025 - May 2026</h1>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <div className="timeline-item">
             <div className="timeline-dot"></div>
             <div className="timeline-date">2025</div>
